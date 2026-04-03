@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block content %}
+    <h1>Olá, {{ nome.split()[0] }} 👋</h1>
+    <p class="subtitle">Você está autenticado com sucesso.</p>
+
+    <hr class="divider">
+
+    <div style="background: var(--bg); border: 1px solid var(--border); border-radius: 12px; padding: 20px; margin-bottom: 24px;">
+        <div style="font-size: 11px; letter-spacing: 2px; text-transform: uppercase; color: var(--muted); margin-bottom: 6px;">Sessão ativa</div>
+        <div style="font-family: 'Syne', sans-serif; font-weight: 600; font-size: 15px;">{{ nome }}</div>
+    </div>
+
+    <a href="/logout" style="display: block; text-align: center; padding: 14px; border: 1px solid var(--border); border-radius: 10px; color: var(--muted); text-decoration: none; font-size: 14px; transition: border-color 0.2s, color 0.2s;"
+       onmouseover="this.style.borderColor='var(--danger)'; this.style.color='var(--danger)'"
+       onmouseout="this.style.borderColor='var(--border)'; this.style.color='var(--muted)'">
+        Sair da conta
+    </a>
+{% endblock %}
